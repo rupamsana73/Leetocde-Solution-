@@ -1,0 +1,81 @@
+# Kth Distinct String in an Array
+
+| Field | Value |
+|-------|-------|
+| **Platform** | LeetCode |
+| **Difficulty** | Easy |
+| **Language** | python |
+| **Solved On** | December 30, 2026 |
+| **Link** | [View Problem](https://leetcode.com/problems/kth-distinct-string-in-an-array/) |
+| **Runtime** | 5 ms |
+| **Memory** | 12.5 MB |
+
+## Problem Description
+
+<p>A <strong>distinct string</strong> is a string that is present only <strong>once</strong> in an array.</p>
+
+<p>Given an array of strings <code>arr</code>, and an integer <code>k</code>, return <em>the </em><code>k<sup>th</sup></code><em> <strong>distinct string</strong> present in </em><code>arr</code>. If there are <strong>fewer</strong> than <code>k</code> distinct strings, return <em>an <strong>empty string </strong></em><code>""</code>.</p>
+
+<p>Note that the strings are considered in the <strong>order in which they appear</strong> in the array.</p>
+
+<p>&nbsp;</p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground">Python</button></span></span><strong class="example">Example 1:</strong></p>
+
+<pre><strong>Input:</strong> arr = ["d","b","c","b","c","a"], k = 2
+<strong>Output:</strong> "a"
+<strong>Explanation:</strong>
+The only distinct strings in arr are "d" and "a".
+"d" appears 1<sup>st</sup>, so it is the 1<sup>st</sup> distinct string.
+"a" appears 2<sup>nd</sup>, so it is the 2<sup>nd</sup> distinct string.
+Since k == 2, "a" is returned. 
+</pre>
+
+<p><strong class="example">Example 2:</strong></p>
+
+<pre><strong>Input:</strong> arr = ["aaa","aa","a"], k = 1
+<strong>Output:</strong> "aaa"
+<strong>Explanation:</strong>
+All strings in arr are distinct, so the 1<sup>st</sup> string "aaa" is returned.
+</pre>
+
+<p><strong class="example">Example 3:</strong></p>
+
+<pre><strong>Input:</strong> arr = ["a","b","a"], k = 3
+<strong>Output:</strong> ""
+<strong>Explanation:</strong>
+The only distinct string is "b". Since there are fewer than 3 distinct strings, we return an empty string "".
+</pre>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>1 &lt;= k &lt;= arr.length &lt;= 1000</code></li>
+	<li><code>1 &lt;= arr[i].length &lt;= 5</code></li>
+	<li><code>arr[i]</code> consists of lowercase English letters.</li>
+</ul>
+
+
+##  Top Community Optimal Approach
+
+<details>
+<summary>Click to expand</summary>
+
+**Title**: Python simple 2 lines solution
+**Author**: [@TovAm](https://leetcode.com/TovAm/)
+**Upvotes**: 31 👍
+**Link**: [View Original Post](https://leetcode.com/problems/kth-distinct-string-in-an-array/solutions/1550617/)
+
+---
+
+**Python :**
+
+```
+def kthDistinct(self, arr: List[str], k: int) -> str:
+	arr = [i for i in arr if arr.count(i) == 1]
+	return "" if k > len(arr) else arr[k - 1]
+```
+
+**Like it ? please upvote !**
+
+</details>
