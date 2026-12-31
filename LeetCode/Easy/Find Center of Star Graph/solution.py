@@ -1,9 +1,9 @@
 class Solution(object):
     def findCenter(self, edges):
-        count = {}
+        a, b = edges[0]
+        c, d = edges[1]
 
-        for u, v in edges:
-            count[u] = count.get(u, 0) + 1
-            count[v] = count.get(v, 0) + 1
-
-        return max(count, key=count.get)
+        if a == c or a == d:
+            return a
+        else:
+            return b
