@@ -7,8 +7,8 @@
 | **Language** | python |
 | **Solved On** | December 31, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/find-center-of-star-graph/) |
-| **Runtime** | 81 ms |
-| **Memory** | 38.1 MB |
+| **Runtime** | 0 ms |
+| **Memory** | 33.3 MB |
 
 ## Problem Description
 
